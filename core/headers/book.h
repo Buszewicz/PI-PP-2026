@@ -4,7 +4,7 @@
 #include "item.h"
 #include <iostream>
 class Book : public Item {
-    private:
+    protected:
         std::string author;
     public:
     Book(int id, std::string title, std::string author);
